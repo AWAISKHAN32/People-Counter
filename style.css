@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 15px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  width: 360px;   /* nice popup width */
+  box-sizing: border-box;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Input */
+#input-el {
+  width: 93%;
+  padding: 10px;
+  font-size: 14px;
+  border: 2px solid #4CAF50;
+  border-radius: 3px;
+  outline: none;
+  margin-bottom: 12px;
+}
+#input-el:focus {
+  border-color: #2e7d32;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.4);
+}
+
+/* Button row */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.button-row button {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Save buttons */
+#input-btn, #tab-btn {
+  background: #4CAF50;
+  color: #fff;
+}
+#input-btn:hover, #tab-btn:hover {
+  background: #388e3c;
+}
+
+/* Delete button special */
+#del-btn {
+  background: #fff;
+  color:#4CAF50 ;
+  border: 2px solid #4CAF50;
+}
+#del-btn:hover {
+  background: #4CAF50;
+  color: #fff;
+}
+
+/* Leads list */
+#ul-el {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#ul-el li {
+  background: #e8f5e9;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+#ul-el li a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+#ul-el li a:hover {
+  text-decoration: underline;
+}
